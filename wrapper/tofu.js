@@ -49,6 +49,7 @@ async function checkTofu () {
     // An exitCode of 2 may be returned when the '-detailed-exitcode' option
     // is passed to plan. This denotes Success with non-empty
     // diff (changes present).
+    process.exitCode = exitCode;
     return;
   }
 

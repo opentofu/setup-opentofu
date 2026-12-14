@@ -1,5 +1,4 @@
-#!/usr/bin/env node
-import { createRequire as __WEBPACK_EXTERNAL_createRequire } from "module";
+#!/usr/bin/env nodeimport { createRequire as __WEBPACK_EXTERNAL_createRequire } from "module";
 /******/ var __webpack_modules__ = ({
 
 /***/ 770:
@@ -31614,6 +31613,7 @@ const tofuBin = (() => {
 /* harmony default export */ const tofu_bin = (tofuBin);
 
 ;// CONCATENATED MODULE: ./wrapper/tofu.js
+
 /**
  * Copyright (c) HashiCorp, Inc.
  * Copyright (c) OpenTofu
@@ -31664,6 +31664,7 @@ async function checkTofu () {
     // An exitCode of 2 may be returned when the '-detailed-exitcode' option
     // is passed to plan. This denotes Success with non-empty
     // diff (changes present).
+    process.exitCode = exitCode;
     return;
   }
 
