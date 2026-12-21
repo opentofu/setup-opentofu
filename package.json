@@ -28,7 +28,7 @@
 		"semver": "^7.8.6"
 	},
 	"devDependencies": {
-		"@vercel/ncc": "0.45.0",
+		"@vercel/ncc": "0.45.1",
 		"husky": "9.1.7",
 		"jest": "^30.5.2",
 		"semistandard": "17.0.0"
